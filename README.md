@@ -117,4 +117,8 @@ Platform: LeetCode
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/AyushKurhade/LeetCode_practice/tree/master/0486-predict-the-winner) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/AyushKurhade/LeetCode_practice/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
